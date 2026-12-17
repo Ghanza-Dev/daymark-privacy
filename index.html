@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daymark — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #f3efe6;
+    --surface: #fffdf8;
+    --ink: #20261f;
+    --muted: #5c6459;
+    --accent: #234836;
+    --amber: #a36522;
+    --line: #e1dbce;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main {
+    max-width: 720px;
+    margin: 48px auto;
+    padding: 48px 40px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+  }
+  h1, h2 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
+  h1 { font-size: 2.1rem; margin: 0 0 4px; color: var(--accent); }
+  h2 { font-size: 1.25rem; margin: 32px 0 8px; }
+  p, li { color: var(--ink); }
+  .meta { color: var(--muted); font-size: .92rem; margin: 0 0 28px; }
+  .rule { width: 64px; height: 5px; background: var(--amber); border-radius: 3px; margin: 20px 0 28px; }
+  ul { padding-left: 22px; }
+  code { background: #eee9df; padding: 2px 5px; border-radius: 4px; font-size: .9em; }
+  a { color: var(--accent); }
+  footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+  @media (max-width: 640px) {
+    main { margin: 0; padding: 28px 22px; border: 0; border-radius: 0; min-height: 100vh; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Daymark Privacy Policy</h1>
+  <p class="meta">Effective 17 December 2026 · Daymark — To-Do List &amp; Planner (<code>com.daymark.daymark_todo</code>) · Ghanza-Dev</p>
+  <div class="rule"></div>
+
+  <h2>The short version</h2>
+  <p>Daymark is a local-first app. Your tasks, notes, categories, completion history and settings stay on your device. There is no account, no server, no analytics and no advertising. Nothing is uploaded anywhere.</p>
+
+  <h2>What Daymark stores</h2>
+  <p>Daymark saves the following on your device only, in the app's private storage:</p>
+  <ul>
+    <li>Tasks, including titles, notes, due dates, times, priorities, categories, checklists, stars and repeat rules</li>
+    <li>Categories and their colours/icons</li>
+    <li>Completion history used for streaks and progress charts</li>
+    <li>App preferences such as theme, week start and the reminder switch</li>
+    <li>Reminder schedules</li>
+  </ul>
+  <p>This information is not transmitted to the developer or to any third party. Daymark has no internet permission and no cloud sync.</p>
+
+  <h2>Permissions and why they are used</h2>
+  <ul>
+    <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): to show the reminders you set for your tasks.</li>
+    <li><strong>Exact alarms</strong> (<code>SCHEDULE_EXACT_ALARM</code>): to deliver reminders at the time you chose. If exact alarms are unavailable, Daymark falls back to inexact alarms.</li>
+    <li><strong>Vibrate</strong> (<code>VIBRATE</code>): to vibrate for reminders, if your device allows it.</li>
+    <li><strong>Run at startup</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): to restore pending reminders after the device restarts.</li>
+  </ul>
+  <p>Daymark does not request access to your contacts, location, camera, microphone, photos, files, calendar or external storage.</p>
+
+  <h2>Backups you create</h2>
+  <p>Settings → Backup lets you export your workspace as JSON text to the clipboard. This happens only when you tap Export, and the data goes wherever you paste it (for example a notes app or password manager). Import reads JSON that you paste into the app. The developer never receives this data.</p>
+
+  <h2>Data sharing</h2>
+  <p>Daymark does not share data with the developer, advertisers, analytics providers or any other third party. There are no third-party SDKs for advertising, tracking or crash reporting.</p>
+
+  <h2>Data retention and deletion</h2>
+  <p>Your data remains on your device until you delete it. You can:</p>
+  <ul>
+    <li>Delete individual tasks in the app.</li>
+    <li>Use <strong>Settings → Clear all tasks</strong> to remove tasks and completion history.</li>
+    <li>Use <strong>Settings → Clear completed</strong> to remove completed tasks while keeping history.</li>
+    <li>Uninstall the app or clear its storage in Android settings to remove everything.</li>
+  </ul>
+  <p>Because the developer never receives your data, there is no server-side copy to delete.</p>
+
+  <h2>Children</h2>
+  <p>Daymark is a general productivity app and is not directed at children under 13. It does not collect personal information from anyone.</p>
+
+  <h2>Security</h2>
+  <p>Data is kept in the app's private storage, protected by Android's app sandbox. Reminder data is handled by Android's local notification system. No method of storage is completely secure, so keep a backup of anything important.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the effective date above will be updated. Material changes will be noted in the app's release notes.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <strong><a href="mailto:nanamframa2026@gmail.com">nanamframa2026@gmail.com</a></strong></p>
+  <p>You can also open an issue at <a href="https://github.com/Ghanza-Dev/daymark/issues">github.com/Ghanza-Dev/daymark/issues</a>.</p>
+
+  <footer>© 2026 Ghanza-Dev · Daymark is a local-first productivity app.</footer>
+</main>
+</body>
+</html>
